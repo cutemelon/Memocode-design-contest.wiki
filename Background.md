@@ -1,5 +1,7 @@
 ### DNA v.s. Genomes
 * DNA is a molecule that carries most of the _**genetic instructions**_ used in the development, functioning and reproduction of living organisms and many viruses.
+* Base pairs are building blocks of DNA helix and contributed to the folded structure of DNA.There are four bases － adenine(**A**), guanine(**G**), cytosine(**C**), thymine(**T**) in a strand of DNA. A base pair is one of the pairs A-T or C-G.
+* ![DNA](https://rizaputranto.files.wordpress.com/2010/04/dna_base_pairing_helix-01_01_03b.jpg)
 * A genome is an organism's **complete set** of DNA, including all of its genes. Each genome contains all of the information needed to build and maintain that organism. In humans, a copy of the entire genome more than 3 billion DNA base pairs is contained in all cells that have a nucleus.
 
 ### Sequence alignment
