@@ -5,7 +5,8 @@ A first step in any alignment algorithm is to create a _**data structure**_ of e
 * desc for hash table
 
 ## Prefix trees
-* desc for prefix trees (trie)
+* Trie
+* ![Trie](http://www.programcreek.com/wp-content/uploads/2014/05/implement-trie.png)
 
 ## FM-index
 * desc
