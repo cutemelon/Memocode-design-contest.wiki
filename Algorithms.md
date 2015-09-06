@@ -7,7 +7,7 @@ A first step in any alignment algorithm is to create a _**data structure**_ of e
 ## Prefix trees
 * Trie
 * ![Trie](http://www.programcreek.com/wp-content/uploads/2014/05/implement-trie.png)
-* An implementation of prefix tree can be found in[https://github.com/cutemelon/DataStructure/blob/master/myTrie.java](Trie).
+* An implementation of prefix tree can be found in [https://github.com/cutemelon/DataStructure/blob/master/myTrie.java](Trie).
 
 ## FM-index
 * desc
